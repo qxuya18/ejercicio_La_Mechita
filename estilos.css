@@ -1,0 +1,128 @@
+body{
+    background-color: #e8dfd7e5;
+}
+
+.bg-brown{
+    color: #e8c784;
+    background-color: #392008;
+    align-items: center;
+
+}
+.transicion{
+    transition: transform 0.3s ease;
+}
+
+.transicion :hover {
+    transform: scale(1.2);
+}
+
+.textnav{
+    color: #e8c784;
+    font-family: 'Georgia', serif;
+
+}
+.textnav:hover{
+    color: #78653e;
+}
+
+.margintop{
+    margin-bottom: 35px;
+}
+
+.hero{
+    background-color: #392008;
+    height: 400px;
+    margin: 10px 10px 10px 10px;
+}
+
+main span{
+    padding: 20px 0 0 0;
+    display: block;
+    text-align: center;
+    color: white;
+    /*font-family: 'Georgia', serif;*/
+}
+
+.text-hero{
+    color: white;
+    font-family: 'Georgia', serif;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    gap: 20px;
+}
+.btncustom{
+    text-align: center;
+    padding: 20px;
+    width: 200px;
+    height: 1.5;
+    background-color: #e8c784;
+    transition: transform 0.3s ease;
+}
+.btncustom:hover{
+    transform: scale(1.1);
+}
+
+.btncustom2{
+    color: #e8c784;
+    text-align: center;
+    padding: 18px;
+    width: 200px;
+    height: 1.5;
+    background-color: transparent;
+    border: 2px solid #e8c784;
+    transition: transform 0.3s ease;
+}
+.btncustom2:hover{
+    transform: scale(1.1);
+}
+
+.bargold{
+    background-color: #f5c361;
+    height: 100px;
+    margin: 0 10px 10px 10px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 100%;
+    padding: 25px;
+}
+
+.cursiva {
+  font-style: italic;
+}
+
+.texttitle{
+    color: black;
+    font-family: 'Georgia', serif;
+    font-size: x-large;
+    font-style: italic;
+    font-weight: bold; 
+}
+.texttitle:hover{
+    color: #78653e;
+}
+
+.footer{
+    color: #f5c361;
+    background-color: #392008;
+    height: 200px;
+    margin: 0 10px 10px 10px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 100%;
+    padding: 25px;
+}
+
+.formulario{
+    background-color: #392008;
+}
+
+.boton{
+    color: #e8c784;
+}

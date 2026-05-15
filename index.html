@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel y restaurante la mechita.</title>
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <!-- =========================== AREA DE NAV  ==================================-->
+   <nav class="navbar navbar-expand-lg navbar-dark bg-brown fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand textnav font-family" href="#"><em>La Mechita</em></a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto gap-5 transicion">
+        <li class="nav-item"><a class="nav-link active" href="#">INICIO</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">MENU</a></li>
+        <li class="nav-item"><a class="nav-link" href="#nosotros">NOSOTROS</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">GALERIA</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">CONTACTO</a></li>
+        <li class="nav-item"><a class="nav-link disabled" href="#">RESERVAR</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- =========================== AREA DE HERO ==================================-->
+    <main class="hero">
+      <span class="textnav margintop">TRADICION · SABOR · COMIDA</span>
+      <p class="fs-1 text-hero fst-italic text-center margintop">
+        Bienvenidos a la Mechita
+      </p>
+      <p class="text-hero fst-italic text-center margintop">
+        Cocina auténtica guatemalteca con el sabor de siempre
+      </p>
+      <div class="btn-container">
+        <button type="button" class="btncustom btn-primary">Ver Menu</button>
+        <button type="button" class="btncustom2 btn-primary">
+          Hacer Reservacion
+        </button>
+      </div>
+    </main>
+    <!-- =========================== AREA DE SECTION PLATOS ==================================-->
+    <section id="menu">
+      <div class="bargold navbar">
+        <h5>
+          HORARIO
+          <p>Lun - Dom - 8:00 am - 10:00 pm</p>
+        </h5>
+        <h5>
+          UBICACION
+          <p>Zona 10, Guatemala City</p>
+        </h5>
+        <h5>
+          TELEFONO
+          <p>+502 2222-3333</p>
+        </h5>
+        <h5>
+          EXPERIENCIA
+          <p>+25 años sirviendo</p>
+        </h5>
+      </div>
+      <p class="textnav text-center fs-1">Especialidades</p>
+      <p class="text-center fs-1 texttitle">Nuestros platillos favoritos.</p>
+
+      <div class="row justify-content-center flex-wrap">
+        <article class="col-md-4 mb-4 d-flex justify-content-center">
+          <div
+            class="card text-bg-light"
+            style="width: 22rem; min-height: 20rem"
+          >
+            <!-- Imagen arriba -->
+            <img
+              src="imagenes/pepian.png"
+              class="card-img-top"
+              alt="Pepian de res"
+            />
+
+            <!-- Badge encima del título -->
+            <div class="card-body text-center">
+              <span class="badge bg-warning text-dark mb-2">Recomendado</span>
+              <h3 class="card-title">Pepian de res</h3>
+              <p class="card-text">Receta con pepitoria, miltomate y chile guaque</p>
+              <p class="card-text">Q. 65.00 </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-md-4 mb-4 d-flex justify-content-center">
+  <div class="card text-bg-light" style="width: 22rem; min-height: 20rem;">
+    <!-- Imagen arriba -->
+    <img src="imagenes/kakik.png" class="card-img-top" alt="Pepian de res">
+
+    <!-- Badge encima del título -->
+    <div class="card-body text-center">
+      <span class="badge bg-success text-with mb-2">Especial</span>
+      <h3 class="card-title">Kak'ik</h3>
+      <p class="card-text">Caldo de chunto con chiles y especias mayas.</p>
+      <p class="card-text">Q. 75.00 </p>
+    </div>
+  </div>
+</article>
+
+      <article class="col-md-4 mb-4 d-flex justify-content-center">
+  <div class="card text-bg-light" style="width: 22rem; min-height: 20rem;">
+    <!-- Imagen arriba -->
+    <img src="imagenes/jocon.png" class="card-img-top" alt="Pepian de res">
+
+    <!-- Badge encima del título -->
+    <div class="card-body text-center">
+      <span class="badge bg-primary text-white mb-2">Tradicional</span>
+      <h3 class="card-title">Jocon de Pollo</h3>
+      <p class="card-text">Pollo en salsa verde con cilantro y chile.</p>
+      <p class="card-text">Q. 65.00 </p>
+    </div>
+  </div>
+</article>
+
+    <!-- =========================== AREA DE NUESTRA HISTORIA ==================================-->
+  <section id="nosotros">
+  <p class="textnav text-center fs-1">NUESTRA HISTORIA</p>
+  <p class="text-center fs-1 texttitle">El sabor de Guatemala desde 1998</p>
+
+  <div class="row justify-content-center align-items-center">
+    <!-- Card a la izquierda -->
+    <div class="col-md-5 mb-4">
+      <div class="card text-bg-light p-3" style="min-height: 15rem;">
+        <img src="imagenes/historia.png" alt="Nuestra historia" class="img-fluid">
+      </div>
+    </div>
+
+    <!-- Botón a la derecha -->
+    <div class="col-md-4 d-flex justify-content-center">
+      <button type="button" class="btncustom2 btn-primary">
+        Hacer Reservacion
+      </button>
+    </div>
+  </div>
+  <p class="fs-4 text-center texttitle">La Mechita nació del amor por la cocina tradicional guatemalteca. 
+Fundada por la familia Morales, cada platillo lleva el cariño y los 
+secretos de generaciones que han preservado los sabores auténticos 
+de nuestra tierra.</p>
+</section>
+
+<div class="row justify-content-center flex-wrap">
+  <P>==============================================================================================================================</P>
+  <P class="text-center fs-3 textnav">TESTIMONIOS</P>
+        <article class="col-md-4 mb-4 d-flex justify-content-center">
+          <div
+            class="card text-bg-light"
+            style="width: 22rem; min-height: 20rem"
+          >
+            <!-- Badge encima del título -->
+            <div class="card-body text-center">
+              <span class="badge bg-warning text-dark mb-2">Recomendado</span>
+              <h3 class="card-title">Pepian de res</h3>
+              <p class="card-text">"El mejor pepián que he probado en años. Nos recuerda a la 
+cocina de nuestra abuela."</p>
+              <p>- Maria José R.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-md-4 mb-4 d-flex justify-content-center">
+  <div class="card text-bg-light" style="width: 22rem; min-height: 20rem;">
+    <!-- Badge encima del título -->
+    <div class="card-body text-center">
+      <span class="badge bg-warning text-dark mb-2">Recomendado</span>
+      <h3 class="card-title">Kak'ik</h3>
+      <p class="card-text">"Ambiente acogedor, servicio excelente y sazón inigualable. 
+Ya es nuestro restaurante de cabecera."</p>
+      <p>- Carlos A. & familia.</p>
+    </div>
+  </div>
+</article>
+</div>
+
+
+
+
+<!-- ================================FORMULARIO====================================== -->
+
+  <section id="contacto" class="container my-5">
+  <h2 class="text-center mb-4">Escríbenos</h2>
+  <form class="p-4  rounded shadow">
+    <!-- Nombre -->
+    <div class="mb-3">
+      <label for="nombre" class="form-label">Nombre completo</label>
+      <input type="text" id="nombre" class="form-control" placeholder="Tu nombre" required>
+    </div>
+    <!-- Email -->
+    <div class="mb-3">
+      <label for="email" class="form-label">Correo electrónico</label>
+      <input type="email" id="email" class="form-control" placeholder="correo@ejemplo.com" required>
+    </div>
+    <!-- Servicio -->
+    <div class="mb-3">
+      <label for="servicio" class="form-label">Servicio de interés</label>
+      <select id="servicio" class="form-select">
+        <option>HOTEL</option>
+        <option>RESTAURANTE</option>
+        <option>OTROS SERVICIOS</option>
+      </select>
+    </div>
+    <!-- Mensaje -->
+    <div class="mb-3">
+      <label for="mensaje" class="form-label">Mensaje</label>
+      <textarea id="mensaje" class="form-control" rows="4" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+    </div>
+    <!-- Botón -->
+    <div class="text-center">
+      <button type="submit" class="btn btn-secondary boton">Enviar mensaje</button>
+    </div>
+  </form>
+</section>
+
+
+<!-- ==================================foooter======================================= -->
+<footer class="footer py-4">
+  <div class="container">
+    <div class="row">
+      <!-- Columna 1 -->
+      <div class="col-md-4 mb-3">
+        <h5>LA MECHITA</h5>
+        <p>
+          Cocina tradicional guatemalteca con el corazón puesto en cada platillo.  
+          Una experiencia culinaria llena de sabor y tradición.
+        </p>
+      </div>
+
+      <!-- Columna 2 -->
+      <div class="col-md-4 mb-3">
+        <h5>CONTACTO</h5>
+        <p>Zona 10, Guatemala City</p>
+        <p> +502 2222-3333</p>
+        <p>info@lamechita.gt</p>
+      </div>
+
+      <!-- Columna 3 -->
+      <div class="col-md-4 mb-3">
+        <h5>HORARIOS</h5>
+        <p>Lunes - Viernes: 8:00 am - 10:00 pm</p>
+        <p>Viernes - Domingo: 3:00 am - 11:00 pm</p>
+      </div>
+    </div>
+
+    <!-- Línea inferior -->
+    <div class="text-center mt-3">
+      
+    </div>
+  </div>
+</footer>
+
+    <script src="js/bootstrap.bundle.js" integrity=""></script>
+  </body>
+</html>
